@@ -1,7 +1,6 @@
 **Pharmacist who codes.**
 
-I'm a PharmD graduate and Technical Implementation Specialist working at the intersection of healthcare, software development, and health informatics.
-I'm passionate about building practical solutions that make healthcare more accessible, efficient, and connected.
+I'm a PharmD graduate and Technical Implementation Specialist working at the intersection of healthcare, software development, and health informatics. I am always looking forward to learn and improve myself, to bridge healthcare and technology, to create scalable and impactful solutions. In long term, I aspire to pursue entrepreneurial path to lead and build a technology-enabled solution that can make impact in the healthcare or educational system.
 
 ### About Me
 
